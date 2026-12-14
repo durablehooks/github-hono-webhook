@@ -1,0 +1,10 @@
+{
+  "action": "opened",
+  "issue": {
+    "node_id": "I_example",
+    "html_url": "https://github.com/example/demo/issues/42"
+  },
+  "repository": {
+    "full_name": "example/demo"
+  }
+}
